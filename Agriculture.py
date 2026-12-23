@@ -25,8 +25,8 @@ except ModuleNotFoundError:
 # ==============================================================================
 # 1. CONFIGURATION (DEFAULT KEYS + ENV + SIDEBAR OVERRIDES)
 # ==============================================================================
-DEFAULT_GEMINI_API_KEY = "AQ.Ab8RN6L9xYslXn9EHJMTsvXbKyPpsGrrIfizIRgl8PZgw4eL7w"
-DEFAULT_GOOGLE_MAPS_API_KEY = "AIzaSyDTNKCS2bKjEHbLHEkDaBPmXXKJqZIGdGI"
+DEFAULT_GEMINI_API_KEY = ""
+DEFAULT_GOOGLE_MAPS_API_KEY = ""
 
 MODEL_ID = "gemini-2.5-flash"
 SQLITE_DB_PATH = "agri_advisor_logs.db"
@@ -253,16 +253,24 @@ class AgriDoc:
 
 AGRI_DOCS = [
     AgriDoc(
-        "Kharif (Jun-Oct) Red Soil (Chalka): pH 6.0-7.5, low N & P, moderate K. Suitable Kharif crops: Cotton, Red Gram (Tur), Maize, Jowar, Groundnut, Castor.",
-        {"topic": "soil_crop", "season": "Kharif"},
+        "Kharif (Jun-Oct) Red Soil (Chalka): pH 6.0-7.5, low N & P, moderate K. Suitable crops: Cotton, Red Gram (Tur), Maize, Jowar, Groundnut, Castor.",
+        {"topic": "soil_crop", "season": "Kharif", "soil": "Red soil"},
     ),
     AgriDoc(
-        "Kharif (Jun-Oct) Black Cotton Soil (Regur): pH 7.5-8.5, high clay & moisture retention. Suitable Kharif crops: Cotton, Soybean, Chilli, Turmeric.",
-        {"topic": "soil_crop", "season": "Kharif"},
+        "Kharif (Jun-Oct) Black Cotton Soil (Regur): pH 7.5-8.5, high clay & moisture retention. Suitable crops: Soybean, Chilli, Turmeric.",
+        {"topic": "soil_crop", "season": "Kharif", "soil": "Black cotton soil"},
     ),
     AgriDoc(
-        "Rabi (Oct/Nov-Feb/Mar) Telangana Crops: Suitable for residual soil moisture or irrigated plots — Bengal Gram (Chickpea), Maize, Groundnut, Jowar, Sunflower.",
-        {"topic": "soil_crop", "season": "Rabi"},
+        "Kharif (Jun-Oct) Alluvial Soil: pH 6.5-7.5, fertile, good drainage. Suitable crops: Rice, Maize, Sugarcane.",
+        {"topic": "soil_crop", "season": "Kharif", "soil": "Alluvial soil"},
+    ),
+    AgriDoc(
+        "Rabi (Oct/Nov-Feb/Mar) Telangana crops for residual soil moisture or irrigated plots: Bengal Gram (Chickpea), Maize, Groundnut, Jowar, Sunflower.",
+        {"topic": "soil_crop", "season": "Rabi", "state": "Telangana"},
+    ),
+    AgriDoc(
+        "Rabi (Oct/Nov-Feb/Mar) Andhra Pradesh crops for residual soil moisture or irrigated plots: Rice, Maize, Sugarcane.",
+        {"topic": "soil_crop", "season": "Rabi", "state": "Andhra Pradesh"},
     ),
     AgriDoc(
         "Cotton NPK Guide: ~48:24:24 kg/acre. Phosphorus as basal; split Nitrogen at 30, 60, and 90 days after sowing.",
@@ -575,32 +583,37 @@ def get_mandi_rates() -> dict[str, str]:
 
 
 REGION_PROFILES = [
-    ("Warangal", "Red soil", ["Cotton", "Maize", "Red Gram"]),
-    ("Karimnagar", "Black cotton soil", ["Cotton", "Maize", "Chilli"]),
-    ("Nizamabad", "Black cotton soil", ["Maize", "Cotton", "Turmeric"]),
-    ("Mahabubnagar", "Red soil", ["Cotton", "Red Gram", "Millets"]),
-    ("Khammam", "Red soil", ["Cotton", "Chilli", "Maize"]),
-    ("Karimnagar", "Red soil", ["Cotton", "Maize", "Chilli"]),
-    ("Mahabubnagar", "Black cotton soil", ["Cotton", "Red Gram", "Millets"]),
-    ("Nizamabad", "Red soil", ["Maize", "Cotton", "Turmeric"]),
-    ("Khammam", "Black cotton soil", ["Cotton", "Chilli", "Maize"]),
-    ("Warangal", "Black cotton soil", ["Cotton", "Maize", "Red Gram"]),
-    ("Chittoor", "Black cotton soil", ["Cotton", "Chilli", "Maize"]),
-    ("Nalgonda", "Red soil", ["Groundnut", "Red Gram", "Millets"]),
-    ("Tandur", "Black cotton soil", ["Red Gram", "Groundnut", "Maize"]),
-    ("Adilabad", "Red soil", ["Cotton", "Soybean", "Maize"]),
-    ("Adilabad", "Black cotton soil", ["Cotton", "Soybean", "Chilli"]),
-    ("Nizamabad", "Red soil", ["Maize", "Cotton", "Turmeric"]),
-    ("Guntur", "Red soil", ["Chillies","Red Chilli","Cotton", "Maize"]),
-    ("Guntur", "Alluvial soil", ["Rice","Maize", "Sugarcane"]),
-    ("Chittoor", "Red soil", ["Groundnut","Banana", "Rice"]),
-    ("Chittoor", "Alluvial soil", ["Rice","Maize", "Sugarcane"]),
-    ("Anantapur", "Red soil", ["Groundnut","Pulses", "Millets"]),
-    ("Anantapur", "Black cotton soil", ["Cotton","Maize", "Chilli"]),
-    ("Vijayawada", "Red soil", ["Cotton","Maize", "Chilli"]),
-    ("Vijayawada", "Alluvial soil", ["Rice","Maize", "Sugarcane"]),
-    ("Hyderabad", "Red soil", ["Millets","Pulses", "Vegetables"]),
-    ("Ranga Reddy", "Red soil", ["Millets","Pulses", "Vegetables"])
+    ("Telangana", "Warangal", "Red soil", ("Cotton", "Red Gram", "Maize")),
+    ("Telangana", "Karimnagar", "Black cotton soil", ("Cotton", "Maize", "Chilli")),
+    ("Telangana", "Nizamabad", "Black cotton soil", ("Maize", "Cotton", "Turmeric")),
+    ("Telangana", "Mahabubnagar", "Red soil", ("Cotton", "Red Gram", "Millets")),
+    ("Telangana", "Khammam", "Red soil", ("Cotton", "Chilli", "Maize")),
+    ("Telangana", "Nalgonda", "Red soil", ("Groundnut", "Red Gram", "Millets")),
+    ("Telangana", "Tandur", "Black cotton soil", ("Red Gram", "Groundnut", "Maize")),
+    ("Telangana", "Adilabad", "Red soil", ("Cotton", "Soybean", "Maize")),
+    ("Telangana", "Hyderabad", "Red soil", ("Millets", "Pulses", "Maize")),
+    ("Telangana", "Ranga Reddy", "Red soil", ("Millets", "Pulses", "Maize")),
+    ("Andhra Pradesh", "Guntur", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
+    ("Andhra Pradesh", "Guntur", "Red soil", ("Chilli", "Groundnut", "Maize")),
+    ("Andhra Pradesh", "Guntur", "Black cotton soil", ("Cotton", "Maize", "Chilli")),
+    ("Andhra Pradesh", "Chittoor", "Red soil", ("Groundnut", "Banana", "Rice")),
+    ("Andhra Pradesh", "Anantapur", "Red soil", ("Groundnut", "Pulses", "Millets")),
+    ("Andhra Pradesh", "Chittoor", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
+    ("Andhra Pradesh", "Anantapur", "Black cotton soil", ("Cotton", "Maize", "Chilli")),
+    ("Telangana", "Warangal", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
+    ("Telangana", "Karimnagar", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
+    ("Telangana", "Nizamabad", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
+    ("Telangana", "Mahabubnagar", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
+    ("Telangana", "Khammam", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
+    ("Telangana", "Nalgonda", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
+    ("Telangana", "Tandur", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
+    ("Telangana", "Adilabad", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
+    ("Andhra Pradesh", "Vijayawada", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
+    ("Andhra Pradesh", "Chittoor", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
+    ("Andhra Pradesh", "Anantapur", "Alluvial soil", ("Jowar", "Groundnut", "Pulses")),
+    ("Andhra Pradesh", "Guntur", "Alluvial soil", ("Red Chilli", "Turmeric", "Sugarcane")),
+    ("Andhra Pradesh", "Guntur", "Red soil", ("Red Chilli", "Groundnut", "Maize"))
+
 ]
 
 REGION_COORDINATES = {
@@ -816,11 +829,12 @@ with st.sidebar:
 
     st.divider()
     st.header("Field Details")
-    location = st.selectbox(
-        "Region",
-        [f"{region}, Telangana"  for region, _, _ in REGION_PROFILES] + [f"{region}, Andhra Pradesh" for region, _, _ in REGION_PROFILES],
-        index=0,
-    )
+    selected_state = st.selectbox("State", ["Telangana", "Andhra Pradesh"])
+    state_regions = [
+        region for state, region, _, _ in REGION_PROFILES if state == selected_state
+    ]
+    selected_region = st.selectbox("Region", state_regions)
+    location = f"{selected_region}, {selected_state}"
     land_acres = st.number_input("Land (Acres)", min_value=0.25, max_value=500.0, value=2.0, step=0.25)
     soil_type = st.selectbox("Soil Type", ["Red soil", "Black cotton soil", "Alluvial soil"])
     season = st.selectbox("Season", ["Kharif", "Rabi", "Zaid"])
@@ -839,29 +853,26 @@ with c_fast2:
     use_gemini_polish = st.checkbox("Use Gemini text call", value=False)
 
 st.subheader("Regional Crop Suitability")
-region_filter = st.selectbox(
-    "Show region",
-    ["All regions"] + [region for region, _, _ in REGION_PROFILES],
-)
-region_rows = []
-for region, regional_soil, dominant_crops in REGION_PROFILES:
-    if region_filter != "All regions" and region_filter != region:
-        continue
-    npk = estimate_npk_from_soil(regional_soil)
-    matches = score_crops(
-        npk["N"], npk["P"], npk["K"], npk["pH"],
-        season=season,
-    )
-    region_rows.append({
-        "Region": region,
-        "Soil": regional_soil,
-        "Season": season,
-        "Dominant crops": ", ".join(dominant_crops),
-        "Score-based crops": ", ".join(matches),
-    })
-st.dataframe(region_rows, use_container_width=True, hide_index=True)
+for state_name in ["Telangana", "Andhra Pradesh"]:
+    st.markdown(f"#### {state_name}")
+    region_rows = []
+    for profile_state, region, regional_soil, suitable_crops in REGION_PROFILES:
+        if profile_state != state_name:
+            continue
+        npk = estimate_npk_from_soil(regional_soil)
+        matches = score_crops(
+            npk["N"], npk["P"], npk["K"], npk["pH"],
+            season=season,
+        )
+        region_rows.append({
+            "Region": region,
+            "Soil": regional_soil,
+            "Season": season,
+            "Regional suitable crops": ", ".join(suitable_crops),
+            "Top 3 score-based crops": ", ".join(matches),
+        })
+    st.dataframe(region_rows, use_container_width=True, hide_index=True)
 
-selected_region = location.split(",")[0].strip()
 lat, lon = REGION_COORDINATES.get(selected_region, (17.3850, 78.4867))
 forecast = fetch_weather(lat, lon)
 weather_c1, weather_c2, weather_c3 = st.columns(3)
