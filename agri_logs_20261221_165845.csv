@@ -1,0 +1,67 @@
+﻿id,created_at_utc,farmer_query,location,land_acres,soil_type,season,npk_ph_json,has_leaf_image,leaf_image_name,crop_recommendations,weather_report,disease_report,fertilizer_plan,irrigation_schedule,market_report,final_advisory
+6,2026-12-21T16:58:45.060994+00:00,Which crop is suitable for my soil and season?,"Vijayawada, Andhra Pradesh",2.0,Alluvial soil,Rabi,"{""N"": 50, ""P"": 30, ""K"": 40, ""pH"": 7.0}",0,,"### Suitable Crops for Alluvial soil (Rabi)
+**Top Suitable Crops (Alluvial soil • Rabi):** Sunflower (7% • Rabi), Maize (7% • Rabi), Groundnut (7% • Rabi)
+
+Rabi (Oct/Nov-Feb/Mar) Telangana Crops: Suitable for residual soil moisture or irrigated plots — Bengal Gram (Chickpea), Maize, Groundnut, Jowar, Sunflower. Kharif (Jun-Oct) Black Cotton Soil (Regur): pH 7.5-8.5, high clay & moisture retention. Suitable Kharif crops: Cotton, Soybean, Chilli, Turmeric.
+
+> *Verify exact field conditions with a Soil Health Card and local agriculture officer.*",Instant Rabi soil-crop mode,Instant Rabi soil-crop mode,Instant Rabi soil-crop mode,Instant Rabi soil-crop mode,Instant Rabi soil-crop mode,"### Suitable Crops for Alluvial soil (Rabi)
+**Top Suitable Crops (Alluvial soil • Rabi):** Sunflower (7% • Rabi), Maize (7% • Rabi), Groundnut (7% • Rabi)
+
+Rabi (Oct/Nov-Feb/Mar) Telangana Crops: Suitable for residual soil moisture or irrigated plots — Bengal Gram (Chickpea), Maize, Groundnut, Jowar, Sunflower. Kharif (Jun-Oct) Black Cotton Soil (Regur): pH 7.5-8.5, high clay & moisture retention. Suitable Kharif crops: Cotton, Soybean, Chilli, Turmeric.
+
+> *Verify exact field conditions with a Soil Health Card and local agriculture officer.*"
+5,2026-12-21T16:58:31.106828+00:00,Which crop is suitable for my soil and season?,"Vijayawada, Andhra Pradesh",2.0,Alluvial soil,Kharif,"{""N"": 50, ""P"": 30, ""K"": 40, ""pH"": 7.0}",0,,"### Suitable Crops for Alluvial soil (Kharif)
+**Top Suitable Crops (Alluvial soil • Kharif):** Soybean (7% • Kharif), Castor (7% • Kharif), Maize (7% • Kharif)
+
+Kharif (Jun-Oct) Black Cotton Soil (Regur): pH 7.5-8.5, high clay & moisture retention. Suitable Kharif crops: Cotton, Soybean, Chilli, Turmeric. Kharif (Jun-Oct) Red Soil (Chalka): pH 6.0-7.5, low N & P, moderate K. Suitable Kharif crops: Cotton, Red Gram (Tur), Maize, Jowar, Groundnut, Castor.
+
+> *Verify exact field conditions with a Soil Health Card and local agriculture officer.*",Instant Kharif soil-crop mode,Instant Kharif soil-crop mode,Instant Kharif soil-crop mode,Instant Kharif soil-crop mode,Instant Kharif soil-crop mode,"### Suitable Crops for Alluvial soil (Kharif)
+**Top Suitable Crops (Alluvial soil • Kharif):** Soybean (7% • Kharif), Castor (7% • Kharif), Maize (7% • Kharif)
+
+Kharif (Jun-Oct) Black Cotton Soil (Regur): pH 7.5-8.5, high clay & moisture retention. Suitable Kharif crops: Cotton, Soybean, Chilli, Turmeric. Kharif (Jun-Oct) Red Soil (Chalka): pH 6.0-7.5, low N & P, moderate K. Suitable Kharif crops: Cotton, Red Gram (Tur), Maize, Jowar, Groundnut, Castor.
+
+> *Verify exact field conditions with a Soil Health Card and local agriculture officer.*"
+4,2026-12-21T16:58:20.285796+00:00,Which crop is suitable for my soil and season?,"Vijayawada, Andhra Pradesh",2.0,Red soil,Kharif,"{""N"": 45, ""P"": 25, ""K"": 35, ""pH"": 6.6}",0,,"### Suitable Crops for Red soil (Kharif)
+**Top Suitable Crops (Red soil • Kharif):** Soybean (7% • Kharif), Castor (7% • Kharif), Groundnut (7% • Kharif)
+
+Kharif (Jun-Oct) Red Soil (Chalka): pH 6.0-7.5, low N & P, moderate K. Suitable Kharif crops: Cotton, Red Gram (Tur), Maize, Jowar, Groundnut, Castor. Kharif (Jun-Oct) Black Cotton Soil (Regur): pH 7.5-8.5, high clay & moisture retention. Suitable Kharif crops: Cotton, Soybean, Chilli, Turmeric.
+
+> *Verify exact field conditions with a Soil Health Card and local agriculture officer.*",Instant Kharif soil-crop mode,Instant Kharif soil-crop mode,Instant Kharif soil-crop mode,Instant Kharif soil-crop mode,Instant Kharif soil-crop mode,"### Suitable Crops for Red soil (Kharif)
+**Top Suitable Crops (Red soil • Kharif):** Soybean (7% • Kharif), Castor (7% • Kharif), Groundnut (7% • Kharif)
+
+Kharif (Jun-Oct) Red Soil (Chalka): pH 6.0-7.5, low N & P, moderate K. Suitable Kharif crops: Cotton, Red Gram (Tur), Maize, Jowar, Groundnut, Castor. Kharif (Jun-Oct) Black Cotton Soil (Regur): pH 7.5-8.5, high clay & moisture retention. Suitable Kharif crops: Cotton, Soybean, Chilli, Turmeric.
+
+> *Verify exact field conditions with a Soil Health Card and local agriculture officer.*"
+3,2026-12-21T16:54:32.666802+00:00,Which crop is suitable for my soil and season?,"Vijayawada, Andhra Pradesh",2.0,Alluvial soil,Rabi,"{""N"": 50, ""P"": 30, ""K"": 40, ""pH"": 7.0}",0,,"### Suitable Crops for Alluvial soil (Rabi)
+**Top Suitable Crops (Alluvial soil • Rabi):** Maize (19% • Rabi), Groundnut (19% • Rabi), Millets (Jowar) (17% • Rabi)
+
+Rabi (Oct/Nov-Feb/Mar) Telangana Crops: Suitable for residual soil moisture or irrigated plots — Bengal Gram (Chickpea), Maize, Groundnut, Jowar, Sunflower. Kharif (Jun-Oct) Black Cotton Soil (Regur): pH 7.5-8.5, high clay & moisture retention. Suitable Kharif crops: Cotton, Soybean, Chilli, Turmeric.
+
+> *Verify exact field conditions with a Soil Health Card and local agriculture officer.*",Instant Rabi soil-crop mode,Instant Rabi soil-crop mode,Instant Rabi soil-crop mode,Instant Rabi soil-crop mode,Instant Rabi soil-crop mode,"### Suitable Crops for Alluvial soil (Rabi)
+**Top Suitable Crops (Alluvial soil • Rabi):** Maize (19% • Rabi), Groundnut (19% • Rabi), Millets (Jowar) (17% • Rabi)
+
+Rabi (Oct/Nov-Feb/Mar) Telangana Crops: Suitable for residual soil moisture or irrigated plots — Bengal Gram (Chickpea), Maize, Groundnut, Jowar, Sunflower. Kharif (Jun-Oct) Black Cotton Soil (Regur): pH 7.5-8.5, high clay & moisture retention. Suitable Kharif crops: Cotton, Soybean, Chilli, Turmeric.
+
+> *Verify exact field conditions with a Soil Health Card and local agriculture officer.*"
+2,2026-12-21T16:54:19.815446+00:00,Which crop is suitable for my soil and season?,"Vijayawada, Andhra Pradesh",2.0,Alluvial soil,Kharif,"{""N"": 50, ""P"": 30, ""K"": 40, ""pH"": 7.0}",0,,"### Suitable Crops for Alluvial soil (Kharif)
+**Top Suitable Crops (Alluvial soil • Kharif):** Maize (17% • Kharif), Cotton (17% • Kharif), Groundnut (17% • Kharif)
+
+Kharif (Jun-Oct) Black Cotton Soil (Regur): pH 7.5-8.5, high clay & moisture retention. Suitable Kharif crops: Cotton, Soybean, Chilli, Turmeric. Kharif (Jun-Oct) Red Soil (Chalka): pH 6.0-7.5, low N & P, moderate K. Suitable Kharif crops: Cotton, Red Gram (Tur), Maize, Jowar, Groundnut, Castor.
+
+> *Verify exact field conditions with a Soil Health Card and local agriculture officer.*",Instant Kharif soil-crop mode,Instant Kharif soil-crop mode,Instant Kharif soil-crop mode,Instant Kharif soil-crop mode,Instant Kharif soil-crop mode,"### Suitable Crops for Alluvial soil (Kharif)
+**Top Suitable Crops (Alluvial soil • Kharif):** Maize (17% • Kharif), Cotton (17% • Kharif), Groundnut (17% • Kharif)
+
+Kharif (Jun-Oct) Black Cotton Soil (Regur): pH 7.5-8.5, high clay & moisture retention. Suitable Kharif crops: Cotton, Soybean, Chilli, Turmeric. Kharif (Jun-Oct) Red Soil (Chalka): pH 6.0-7.5, low N & P, moderate K. Suitable Kharif crops: Cotton, Red Gram (Tur), Maize, Jowar, Groundnut, Castor.
+
+> *Verify exact field conditions with a Soil Health Card and local agriculture officer.*"
+1,2026-12-17T14:23:07.106834+00:00,Which crop is suitable for my soil and season?,"Warangal, Telangana",2.0,Red soil,Kharif,"{""N"": 45, ""P"": 25, ""K"": 35, ""pH"": 6.6}",0,,"### Suitable Crops for Red soil (Kharif)
+**Top Suitable Crops (Red soil • Kharif):** Groundnut (17% • Kharif), Maize (17% • Kharif), Cotton (16% • Kharif)
+
+Kharif (Jun-Oct) Red Soil (Chalka): pH 6.0-7.5, low N & P, moderate K. Suitable Kharif crops: Cotton, Red Gram (Tur), Maize, Jowar, Groundnut, Castor. Kharif (Jun-Oct) Black Cotton Soil (Regur): pH 7.5-8.5, high clay & moisture retention. Suitable Kharif crops: Cotton, Soybean, Chilli, Turmeric.
+
+> *Verify exact field conditions with a Soil Health Card and local agriculture officer.*",Instant Kharif soil-crop mode,Instant Kharif soil-crop mode,Instant Kharif soil-crop mode,Instant Kharif soil-crop mode,Instant Kharif soil-crop mode,"### Suitable Crops for Red soil (Kharif)
+**Top Suitable Crops (Red soil • Kharif):** Groundnut (17% • Kharif), Maize (17% • Kharif), Cotton (16% • Kharif)
+
+Kharif (Jun-Oct) Red Soil (Chalka): pH 6.0-7.5, low N & P, moderate K. Suitable Kharif crops: Cotton, Red Gram (Tur), Maize, Jowar, Groundnut, Castor. Kharif (Jun-Oct) Black Cotton Soil (Regur): pH 7.5-8.5, high clay & moisture retention. Suitable Kharif crops: Cotton, Soybean, Chilli, Turmeric.
+
+> *Verify exact field conditions with a Soil Health Card and local agriculture officer.*"
