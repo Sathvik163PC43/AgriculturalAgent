@@ -336,32 +336,12 @@ _CROP_PROFILES = [
     ("Turmeric", ("Kharif", "Rabi"), {"n": 80.0, "p": 40.0, "k": 60.0, "ph": 6.5, "temp": 27.0, "rain": 120.0}),
     ("Soybean", ("Kharif",), {"n": 50.0, "p": 30.0, "k": 30.0, "ph": 6.8, "temp": 26.0, "rain": 100.0}),
     ("Rice", ("Kharif", "Rabi"), {"n": 100.0, "p": 50.0, "k": 50.0, "ph": 6.5, "temp": 28.0, "rain": 200.0}),
-    ("Sunflower", ("Rabi",), {"n": 60.0, "p": 30.0, "k": 40.0, "ph": 6.8, "temp": 25.0, "rain": 70.0}),
+    ("Sunflower", ("Rabi", "Zaid"), {"n": 60.0, "p": 30.0, "k": 40.0, "ph": 6.8, "temp": 25.0, "rain": 70.0}),
     ("Castor", ("Kharif",), {"n": 40.0, "p": 20.0, "k": 30.0, "ph": 7.0, "temp": 30.0, "rain": 60.0}),
-    ("Jute", ("Kharif",), {"n": 80.0, "p": 40.0, "k": 50.0, "ph": 6.5, "temp": 28.0, "rain": 150.0}),
     ("Banana", ("Kharif", "Rabi"), {"n": 150.0, "p": 100.0, "k": 200.0, "ph": 6.5, "temp": 27.0, "rain": 250.0}),
-    ("Papaya", ("Kharif", "Rabi"), {"n": 100.0, "p": 50.0, "k": 100.0, "ph": 6.5, "temp": 28.0, "rain": 200.0}),
     ("Sugarcane", ("Kharif", "Rabi"), {"n": 120.0, "p": 60.0, "k": 150.0, "ph": 6.5, "temp": 28.0, "rain": 250.0}),
-    ("Potato", ("Rabi",), {"n": 80.0, "p": 40.0, "k": 60.0, "ph": 6.0, "temp": 20.0, "rain": 50.0}),
-    ("Maize (Rabi)", ("Rabi",), {"n": 70.0, "p": 35.0, "k": 50.0, "ph": 6.5, "temp": 25.0, "rain": 60.0}),
-    ("Mango", ("Kharif", "Rabi"), {"n": 80.0, "p": 40.0, "k": 60.0, "ph": 6.5, "temp": 28.0, "rain": 150.0}),
-    ("Millets", ("Kharif", "Rabi"), {"n": 30.0, "p": 15.0, "k": 20.0, "ph": 6.8, "temp": 30.0, "rain": 40.0}),
-    ("Pulses", ("Kharif", "Rabi"), {"n": 20.0, "p": 30.0, "k": 20.0, "ph": 6.5, "temp": 28.0, "rain": 50.0}),
-    ("Chillies", ("Kharif", "Rabi"), {"n": 90.0, "p": 45.0, "k": 60.0, "ph": 6.8, "temp": 28.0, "rain": 120.0}),
-    ("Turmeric (Rabi)", ("Rabi",), {"n": 70.0, "p": 35.0, "k": 50.0, "ph": 6.5, "temp": 26.0, "rain": 100.0}),
-    ("Soybean (Rabi)", ("Rabi",), {"n": 60.0, "p": 30.0, "k": 40.0, "ph": 6.8, "temp": 25.0, "rain": 80.0}),
-    ("Rice (Rabi)", ("Rabi",), {"n": 90.0, "p": 45.0, "k": 60.0, "ph": 6.5, "temp": 27.0, "rain": 150.0}),
-    ("Red Chilli", ("Kharif", "Rabi"), {"n": 100.0, "p": 50.0, "k": 70.0, "ph": 6.8, "temp": 28.0, "rain": 130.0}),
-    ("Green Chilli", ("Kharif", "Rabi"), {"n": 90.0, "p": 45.0, "k": 60.0, "ph": 6.8, "temp": 28.0, "rain": 120.0}),
-    ("Turmeric (Kharif)", ("Kharif",), {"n": 80.0, "p": 40.0, "k": 60.0, "ph": 6.5, "temp": 27.0, "rain": 120.0}),
-    ("Soybean (Kharif)", ("Kharif",), {"n": 50.0, "p": 30.0, "k": 30.0, "ph": 6.8, "temp": 26.0, "rain": 100.0}),
-    ("Rice (Kharif)", ("Kharif",), {"n": 100.0, "p": 50.0, "k": 50.0, "ph": 6.5, "temp": 28.0, "rain": 200.0}),
-    ("Sunflower (Kharif)", ("Kharif",), {"n": 60.0, "p": 30.0, "k": 40.0, "ph": 6.8, "temp": 25.0, "rain": 70.0}),
-    ("Castor (Kharif)", ("Kharif",), {"n": 40.0, "p": 20.0, "k": 30.0, "ph": 7.0, "temp": 30.0, "rain": 60.0}),
-    ("Jute (Kharif)", ("Kharif",), {"n": 80.0, "p": 40.0, "k": 50.0, "ph": 6.5, "temp": 28.0, "rain": 150.0}),
-    ("Banana (Kharif)", ("Kharif",), {"n": 150.0, "p": 100.0, "k": 200.0, "ph": 6.5, "temp": 27.0, "rain": 250.0}),
-    ("Papaya (Kharif)", ("Kharif",), {"n": 100.0, "p": 50.0, "k": 100.0, "ph": 6.5, "temp": 28.0, "rain": 200.0}),
-    ("Potato (Kharif)", ("Kharif",), {"n": 80.0, "p": 40.0, "k": 60.0, "ph": 6.0, "temp": 20.0, "rain": 50.0}),
+    ("Pulses", ("Kharif", "Rabi", "Zaid"), {"n": 20.0, "p": 30.0, "k": 20.0, "ph": 6.5, "temp": 28.0, "rain": 50.0}),
+    ("Millets", ("Kharif", "Rabi", "Zaid"), {"n": 30.0, "p": 15.0, "k": 20.0, "ph": 6.8, "temp": 30.0, "rain": 40.0}),
 ]
 
 
@@ -373,17 +353,20 @@ def score_crops(
     season: str = "Kharif",
     temp: float = 30.0,
     rain: float = 100.0,
+    preferred_crops: Optional[tuple[str, ...]] = None,
 ) -> list[str]:
     scales = {"n": 60.0, "p": 30.0, "k": 30.0, "ph": 1.5, "temp": 8.0, "rain": 60.0}
     vals = {"n": n, "p": p, "k": k, "ph": ph, "temp": temp, "rain": rain}
     season_clean = (season or "Kharif").strip().lower()
+    preferred_set = {c.strip().lower() for c in (preferred_crops or ())}
 
     scored = []
     for name, seasons, target in _CROP_PROFILES:
         dist2 = sum(((vals[d] - target[d]) / scales[d]) ** 2 for d in scales)
         base_sim = math.exp(-dist2 / len(scales))
         season_match = any(s.lower() == season_clean for s in seasons)
-        adjusted_sim = base_sim * (1.35 if season_match else 0.55)
+        pref_boost = 1.25 if name.lower() in preferred_set else 1.0
+        adjusted_sim = base_sim * (1.35 if season_match else 0.55) * pref_boost
         scored.append((adjusted_sim, name, season_match))
 
     scored.sort(key=lambda item: item[0], reverse=True)
@@ -541,48 +524,21 @@ def get_mandi_rates() -> dict[str, str]:
         "Millets (Jowar)": "₹3,370 / quintal (Mahabubnagar)",
         "Groundnut": "₹6,450 / quintal (Gadwal)",
         "Chilli": "₹16,500 / quintal (Khammam)",
-        "Chillies (Dry Red)": "₹17,200 / quintal (Guntur)",
         "Turmeric": "₹9,800 / quintal (Nizamabad)",
         "Soybean": "₹4,200 / quintal (Adilabad)",
         "Rice": "₹2,800 / quintal (Vijayawada)",
         "Bengal Gram": "₹5,600 / quintal (Anantapur)",
         "Sunflower": "₹5,100 / quintal (Karimnagar)",
         "Castor": "₹5,800 / quintal (Nalgonda)",
-        "Jute": "₹4,900 / quintal (Khammam)",
         "Banana": "₹1,200 / dozen (Chittoor)",
-        "Papaya": "₹1,500 / kg (Nalgonda)",
         "Sugarcane": "₹3,200 / quintal (Guntur)",
-        "Potato": "₹1,800 / quintal (Nizamabad)",
-        "Mango": "₹2,500 / kg (Chittoor)",
         "Pulses": "₹5,400 / quintal (Mahabubnagar)",
         "Millets": "₹3,200 / quintal (Karimnagar)",
-        "Chillies": "₹16,800 / quintal (Guntur)",
-        "Turmeric (Rabi)": "₹9,900 / quintal (Nizamabad)",
-        "Soybean (Rabi)": "₹4,300 / quintal (Adilabad)",
-        "Rice (Rabi)": "₹2,900 / quintal (Vijayawada)",
-        "Sunflower (Rabi)": "₹5,200 / quintal (Karimnagar)",
-        "Castor (Rabi)": "₹5,900 / quintal (Nalgonda)",
-        "Jute (Rabi)": "₹5,000 / quintal (Khammam)",
-        "Banana (Rabi)": "₹1,250 / dozen (Chittoor)",
-        "Papaya (Rabi)": "₹1,550 / kg (Nalgonda)",
-        "Potato (Rabi)": "₹1,850 / quintal (Nizamabad)",
-        "Mango (Rabi)": "₹2,600 / kg (Chittoor)",   
-        "Red Chilli": "₹17,000 / quintal (Guntur)",
-        "Green Chilli": "₹16,500 / quintal (Khammam)",
-        "Turmeric (Kharif)": "₹9,700 / quintal (Nizamabad)",
-        "Soybean (Kharif)": "₹4,100 / quintal (Adilabad)",
-        "Rice (Kharif)": "₹2,750 / quintal (Vijayawada)",
-        "Sunflower (Kharif)": "₹5,000 / quintal (Karimnagar)",
-        "Castor (Kharif)": "₹5,700 / quintal (Nalgonda)",
-        "Jute (Kharif)": "₹4,800 / quintal (Khammam)",
-        "Banana (Kharif)": "₹1,150 / dozen (Chittoor)",
-        "Papaya (Kharif)": "₹1,450 / kg (Nalgonda)",
-        "Potato (Kharif)": "₹1,750 / quintal (Nizamabad)",
-        "Mango (Kharif)": "₹2,400 / kg (Chittoor)",
     }
 
 
-REGION_PROFILES = [
+REGION_PROFILES: list[tuple[str, str, str, tuple[str, str, str]]] = [
+    # Telangana regions
     ("Telangana", "Warangal", "Red soil", ("Cotton", "Red Gram", "Maize")),
     ("Telangana", "Karimnagar", "Black cotton soil", ("Cotton", "Maize", "Chilli")),
     ("Telangana", "Nizamabad", "Black cotton soil", ("Maize", "Cotton", "Turmeric")),
@@ -593,27 +549,11 @@ REGION_PROFILES = [
     ("Telangana", "Adilabad", "Red soil", ("Cotton", "Soybean", "Maize")),
     ("Telangana", "Hyderabad", "Red soil", ("Millets", "Pulses", "Maize")),
     ("Telangana", "Ranga Reddy", "Red soil", ("Millets", "Pulses", "Maize")),
-    ("Andhra Pradesh", "Guntur", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
-    ("Andhra Pradesh", "Guntur", "Red soil", ("Chilli", "Groundnut", "Maize")),
+    # Andhra Pradesh regions
     ("Andhra Pradesh", "Guntur", "Black cotton soil", ("Cotton", "Maize", "Chilli")),
     ("Andhra Pradesh", "Chittoor", "Red soil", ("Groundnut", "Banana", "Rice")),
     ("Andhra Pradesh", "Anantapur", "Red soil", ("Groundnut", "Pulses", "Millets")),
-    ("Andhra Pradesh", "Chittoor", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
-    ("Andhra Pradesh", "Anantapur", "Black cotton soil", ("Cotton", "Maize", "Chilli")),
-    ("Telangana", "Warangal", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
-    ("Telangana", "Karimnagar", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
-    ("Telangana", "Nizamabad", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
-    ("Telangana", "Mahabubnagar", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
-    ("Telangana", "Khammam", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
-    ("Telangana", "Nalgonda", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
-    ("Telangana", "Tandur", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
-    ("Telangana", "Adilabad", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
     ("Andhra Pradesh", "Vijayawada", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
-    ("Andhra Pradesh", "Chittoor", "Alluvial soil", ("Rice", "Maize", "Sugarcane")),
-    ("Andhra Pradesh", "Anantapur", "Alluvial soil", ("Jowar", "Groundnut", "Pulses")),
-    ("Andhra Pradesh", "Guntur", "Alluvial soil", ("Red Chilli", "Turmeric", "Sugarcane")),
-    ("Andhra Pradesh", "Guntur", "Red soil", ("Red Chilli", "Groundnut", "Maize"))
-
 ]
 
 REGION_COORDINATES = {
@@ -625,13 +565,45 @@ REGION_COORDINATES = {
     "Nalgonda": (17.0575, 79.2684),
     "Tandur": (17.2568, 77.5789),
     "Adilabad": (19.6641, 78.5320),
+    "Hyderabad": (17.3850, 78.4867),
+    "Ranga Reddy": (17.3616, 78.4747),
     "Guntur": (16.3067, 80.4344),
     "Chittoor": (16.1175, 79.7925),
     "Anantapur": (14.5833, 78.0333),
     "Vijayawada": (16.5122, 80.6290),
-    "Hyderabad": (17.3850, 78.4867),    
-    "Ranga Reddy": (17.3616, 78.4747)
 }
+
+
+def get_state_region_rows(state_name: str, selected_soil: str, season: str) -> list[dict]:
+    """Build deduplicated region rows with top 3 suitable crops based on soil and season."""
+    seen_regions: set[str] = set()
+    rows: list[dict] = []
+    npk = estimate_npk_from_soil(selected_soil)
+
+    for profile_state, region, default_soil, regional_crops in REGION_PROFILES:
+        if profile_state != state_name or region in seen_regions:
+            continue
+        seen_regions.add(region)
+        lat, lon = REGION_COORDINATES.get(region, (17.3850, 78.4867))
+        weather = fetch_weather(lat, lon)
+        top_3 = score_crops(
+            npk["N"],
+            npk["P"],
+            npk["K"],
+            npk["pH"],
+            season=season,
+            temp=weather["temp_c"],
+            rain=weather["rain_mm"],
+            preferred_crops=regional_crops,
+        )
+        rows.append({
+            "Region": region,
+            "Default Soil": default_soil,
+            "Active Soil": selected_soil,
+            "Season": season,
+            "Top 3 Suitable Crops": " | ".join(top_3),
+        })
+    return rows
 
 
 # ==============================================================================
@@ -782,7 +754,7 @@ class SimpleParallelAgriRunner:
                     pass
 
         state.setdefault("crop_recommendations", "Cotton, Red Gram, Maize")
-        state.setdefault("weather_report", "Telangana forecast unavailable; monitor local rain.")
+        state.setdefault("weather_report", "Forecast unavailable; monitor local rain.")
         state.setdefault("disease_report", "Inspect leaves weekly for spots or pests.")
         state.setdefault("fertilizer_plan", "Follow Soil Health Card NPK recommendations.")
         state.setdefault("irrigation_schedule", "Irrigate at critical growth stages; avoid waterlogging.")
@@ -805,7 +777,7 @@ def get_runner() -> SimpleParallelAgriRunner:
 # ==============================================================================
 st.set_page_config(page_title="Telangana and Andhra Pradesh Agri Advisor", page_icon="🌾", layout="wide")
 st.title("🌾 AI Agricultural Advisor — Telangana and Andhra Pradesh")
-st.caption("Instant Soil + Kharif/Rabi Crops • Parallel 6 Agents • SQLite Logs & CSV")
+st.caption("State-Split Regional Crops • Soil + Season Top 3 Scoring • Parallel 6 Agents • SQLite Logs")
 
 with st.sidebar:
     st.header("API Keys")
@@ -830,9 +802,11 @@ with st.sidebar:
     st.divider()
     st.header("Field Details")
     selected_state = st.selectbox("State", ["Telangana", "Andhra Pradesh"])
-    state_regions = [
-        region for state, region, _, _ in REGION_PROFILES if state == selected_state
-    ]
+    state_regions = list(
+        dict.fromkeys(
+            region for state, region, _, _ in REGION_PROFILES if state == selected_state
+        )
+    )
     selected_region = st.selectbox("Region", state_regions)
     location = f"{selected_region}, {selected_state}"
     land_acres = st.number_input("Land (Acres)", min_value=0.25, max_value=500.0, value=2.0, step=0.25)
@@ -852,26 +826,9 @@ with c_fast1:
 with c_fast2:
     use_gemini_polish = st.checkbox("Use Gemini text call", value=False)
 
-st.subheader("Regional Crop Suitability")
-for state_name in ["Telangana", "Andhra Pradesh"]:
-    st.markdown(f"#### {state_name}")
-    region_rows = []
-    for profile_state, region, regional_soil, suitable_crops in REGION_PROFILES:
-        if profile_state != state_name:
-            continue
-        npk = estimate_npk_from_soil(regional_soil)
-        matches = score_crops(
-            npk["N"], npk["P"], npk["K"], npk["pH"],
-            season=season,
-        )
-        region_rows.append({
-            "Region": region,
-            "Soil": regional_soil,
-            "Season": season,
-            "Regional suitable crops": ", ".join(suitable_crops),
-            "Top 3 score-based crops": ", ".join(matches),
-        })
-    st.dataframe(region_rows, use_container_width=True, hide_index=True)
+st.subheader(f"{selected_state} — Regional Top 3 Crops ({soil_type} • {season})")
+region_rows = get_state_region_rows(selected_state, soil_type, season)
+st.dataframe(region_rows, use_container_width=True, hide_index=True)
 
 lat, lon = REGION_COORDINATES.get(selected_region, (17.3850, 78.4867))
 forecast = fetch_weather(lat, lon)
@@ -879,7 +836,7 @@ weather_c1, weather_c2, weather_c3 = st.columns(3)
 weather_c1.metric("Average 7-day max", f"{forecast['temp_c']} °C")
 weather_c2.metric("7-day rainfall", f"{forecast['rain_mm']} mm")
 weather_c3.metric("Irrigation outlook", "Wet" if forecast["rain_mm"] > 20 else "Dry")
-st.caption(f"{selected_region}: {forecast['note']}")
+st.caption(f"{selected_region}, {selected_state}: {forecast['note']}")
 
 with st.expander("Reference mandi market prices"):
     st.markdown("\n".join(f"- {crop}: {rate}" for crop, rate in get_mandi_rates().items()))
@@ -952,4 +909,3 @@ else:
             st.markdown(f"**Question:** {item['farmer_query']}")
             st.markdown("**Advisory:**")
             st.markdown(item["final_advisory"])
-
